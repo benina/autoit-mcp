@@ -1,0 +1,5 @@
+﻿.venv/
+logs/
+*.au3
+mcp.snippet.json
+__pycache__/
